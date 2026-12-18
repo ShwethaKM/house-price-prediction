@@ -1,0 +1,15 @@
+project:
+  name: house-price-prediction
+  random_state: 42
+
+data:
+  source: sklearn_california_housing
+  original_path: data/raw/california_housing.csv
+  processed_path: data/processed/california_housing.csv
+  target_column: MedHouseVal
+
+eda:
+  output_dir: reports/figures
+  correlation_file: reports/correlation_matrix.png
+  target_distribution_file: reports/target_distribution.png
+  feature_distribution_dir: reports/figures

@@ -1,6 +1,5 @@
 import pandas as pd
 
-
 EXPECTED_FEATURES = [
     "MedInc",
     "HouseAge",
@@ -14,8 +13,7 @@ EXPECTED_FEATURES = [
 
 TARGET_COLUMN = "MedHouseVal"
 
-
-def validate_dataset(df: pd.DataFrame):
+def validate_dataset(df):
 
     # Check empty dataset
     if df.empty:

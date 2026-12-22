@@ -1,15 +1,29 @@
 project:
   name: house-price-prediction
   random_state: 42
+  test_size : 0.2
 
 data:
   source: sklearn_california_housing
   original_path: data/raw/california_housing.csv
   processed_path: data/processed/california_housing.csv
   target_column: MedHouseVal
+  expected_features:
+    - MedInc
+    - HouseAge
+    - AveRooms
+    - AveBedrms
+    - Population
+    - AveOccup
+    - Latitude
+    - Longitude
 
 eda:
   output_dir: reports/figures
   correlation_file: reports/correlation_matrix.png
   target_distribution_file: reports/target_distribution.png
   feature_distribution_dir: reports/figures
+
+preprocessing:
+  numeric: median
+  scaling: false  

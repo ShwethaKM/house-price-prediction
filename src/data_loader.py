@@ -15,6 +15,7 @@ def download_or_return_original_data():
 
         print("Loading existing original dataset.")
         df = pd.read_csv(original_file_path)
+        
     else:
         
         print("Downloading California Housing dataset.")
@@ -27,12 +28,12 @@ def download_or_return_original_data():
 
     return df
 
-if __name__ == "__main__":
+# if __name__ == "__main__":
 
-    df = download_or_return_original_data()
+#     df = download_or_return_original_data()
 
-    print("\nDataset shape:")
-    print(df.shape)
+    # print("\nDataset shape:")
+    # print(df.shape)
 
-    print("\nFirst five records:")
-    print(df.head())
+    # print("\nFirst five records:")
+    # print(df.head())
